@@ -1,0 +1,6 @@
+date,coin,side,usd,price
+2026-10-01,bitcoin,buy,100,95000
+2026-11-01,bitcoin,buy,100,88000
+2026-11-15,ethereum,buy,50,3200
+2026-11-20,ethereum,sell,54.6875,3500
+2026-11-25,solana,buy,60,150
